@@ -808,7 +808,7 @@ tr.clickable { cursor: pointer; }
   </div>
 
   <div class="status">
-    <div class="deadline js-deadline"><span class="dl-open">新メンバー募集中　〆切：10/25(日) 22時</span><span class="dl-closed">今回の新メンバー募集は終了しました（次回は約2か月後の予定）</span></div>
+    <div class="deadline js-deadline"><span class="dl-open">新メンバー募集中　〆切：12/13(日) 22時</span><span class="dl-closed">今回の新メンバー募集は終了しました（次回は約2か月後の予定）</span></div>
     新メンバー募集は2か月に1回です。<a href="#intro-apply">応募について</a>
   </div>
 
@@ -1060,8 +1060,8 @@ tr.clickable { cursor: pointer; }
     </div></details>
     <details class="more"><summary>参加までの流れ</summary><div class="in">
       <ul class="flow">
-        <li>応募ページにて応募<small>募集期間：12/2(水)〜12/7(月)22時</small></li>
-        <li>鯖内メンバーによるNG確認<small>審査期間：12/8(火)〜12/17(木)。3・4と同時進行</small></li>
+        <li>応募ページにて応募<small>募集期間：12/2(水)〜12/13(日)22時</small></li>
+        <li>鯖内メンバーによるNG確認<small>審査期間：12/11(金)〜12/17(木)。3・4と同時進行</small></li>
         <li>SNS確認（発言傾向・人柄チェック）</li>
         <li>武器種・人数のバランス調整（運営にて実施）</li>
         <li>X（旧Twitter）にてDMグループ作成<small>12/18(金)ごろ</small></li>
@@ -1084,7 +1084,7 @@ tr.clickable { cursor: pointer; }
 
   <!-- 応募ボタン -->
   <div class="apply">
-    <div class="deadline js-deadline"><span class="dl-open">募集〆切：12/7(月) 22時</span><span class="dl-closed">この募集は終了しました（次回は約2か月後を予定）</span></div>
+    <div class="deadline js-deadline"><span class="dl-open">募集〆切：12/13(日) 22時</span><span class="dl-closed">この募集は終了しました（次回は約2か月後を予定）</span></div>
     <a class="btn formbtn" href="https://otonasaba-apply.pages.dev/" target="_blank" rel="noopener">応募ページへ</a>
     <p class="note2">募集期間中に応募ページから応募できます。<br>新規応募者と現参加者でお互いにNGがいないか確認するため、応募内容は鯖のメンバーに共有されますのでご了承願います。</p>
   </div>
@@ -1095,7 +1095,7 @@ tr.clickable { cursor: pointer; }
     function applyDeadline(){
       var els = document.querySelectorAll('.js-deadline');
       if (!els.length) return;
-      var due = new Date("2026-12-07T22:00:00+09:00");
+      var due = new Date("2026-12-13T22:00:00+09:00");
       if (new Date() >= due) {
         for (var i = 0; i < els.length; i++) els[i].classList.add('closed');
         // 締切後は応募ボタンもグレーアウト＆クリック無効
